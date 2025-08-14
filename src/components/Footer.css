@@ -1,0 +1,10 @@
+h1 {
+  background-color: rgb(40, 40, 40);
+  color: white;
+  font-size: 1.8rem;
+  font-weight: bold;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  text-align: center;
+  padding: 1.3rem;
+  margin-top: 2rem;
+}

@@ -1,0 +1,78 @@
+.container {
+    margin-top: 5rem;
+    margin-left: 3rem;
+    color: white;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    max-width: 90%;
+}
+
+.container p {
+    margin-bottom: 1.5rem;
+    font-size: 1.3rem;
+}
+
+.container h2 {
+    max-width: 40rem;
+    line-height: 2.4rem;
+    color: white;
+    font-weight: bold;
+    font-size: 1.9rem;
+    margin-bottom: 1.3rem;
+}
+
+.paragraph {
+    max-width: 40rem;
+    line-height: 2.1rem;
+    font-size: 1.2rem;
+    font-weight: 200;
+    color: white;
+}
+
+.btn {
+    margin-top: 1.3rem;
+    width: 13rem;
+    padding: 1rem;
+    font-size: 1.1rem;
+    border-radius: 40px;
+    border: none;
+    color: white;
+    background-color: orangered;
+    cursor: pointer;
+}
+.btn:hover {
+    background-color: #ff5722;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+    .container {
+        margin-left: 1rem;
+        margin-top: 2rem;
+    }
+    .container h2, .paragraph {
+        max-width: 100%;
+        font-size: 1.4rem;
+    }
+    .paragraph {
+        font-size: 1rem;
+        line-height: 1.6rem;
+    }
+    .btn {
+        width: 10rem;
+        padding: 0.8rem;
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        margin: 1rem;
+    }
+    .container h2 {
+        font-size: 1.2rem;
+        line-height: 1.5rem;
+    }
+    .paragraph {
+        font-size: 0.9rem;
+    }
+}
